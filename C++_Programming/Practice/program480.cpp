@@ -1,5 +1,3 @@
-//ternary oprator
-
 #include<iostream>
 using namespace std;
 
