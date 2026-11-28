@@ -1,5 +1,3 @@
-//ternary oprator
-
 #include<iostream>
 using namespace std;
 
@@ -21,11 +19,3 @@ int main()
 
     return 0;
 }
-
-/*
-10
-20
-30
-40
-50
-*/
