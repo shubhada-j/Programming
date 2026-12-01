@@ -18,7 +18,6 @@ class ArrayX
             delete []Arr;
         }
 };
-
 int main()
 {
     ArrayX aobj(5);
