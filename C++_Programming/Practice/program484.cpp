@@ -1,5 +1,3 @@
-//ternary oprator
-
 #include<iostream>
 using namespace std;
 
@@ -42,19 +40,3 @@ int main()
     cout<<Summation(Crr,5)<<"\n";
     return 0;
 }
-
-/*
-10.2
-20.2
-30.2
-40.2
-50.2
-151
-10
-20
-30
-40
-50
-150
-
-*/
