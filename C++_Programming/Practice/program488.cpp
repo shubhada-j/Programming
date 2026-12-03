@@ -1,0 +1,83 @@
+#include<iostream>
+using namespace std;
+
+template <class T>
+class ArrayX
+{
+    public:
+        T *Arr;
+        int Size;
+
+        ArrayX(int No)
+        {
+            Size = No;
+            Arr = new T[Size];
+        }
+
+        ~ArrayX()
+        {
+            delete []Arr;
+        }
+
+        void Accept()   //getter
+        {
+            int i = 0;
+            cout<<"Enter the elements : "<<"\n";
+
+            for(i = 0; i<Size;i++)
+            {
+                cin>>Arr[i];
+            }
+        }
+
+        void Display()  //setter
+        {
+            int i = 0;
+            cout<<"Elemets of the array are : "<<"\n";
+
+            for(i = 0; i<Size;i++)
+            {
+                cout<<Arr[i]<<"\n";
+            }
+        }
+
+        T Summation()  //setter
+        {
+            int i = 0;
+            T Sum = 0;
+
+            for(i = 0; i<Size;i++)
+            {
+                Sum = Sum + Arr[i];
+            }
+
+            return Sum;
+        }
+};
+
+int main()
+{
+    ArrayX <int>aobj(5);
+
+    aobj.Accept();
+    aobj.Display();
+    cout<<"Summation is : "<<aobj.Summation()<<"\n";
+
+    return 0;
+}
+
+/*
+Enter the elements :
+10
+20
+30
+40
+50
+Elemets of the array are :
+10
+20
+30
+40
+50
+Summation is : 150
+*/
