@@ -25,7 +25,7 @@ ArrayX :: ~ArrayX()
     delete []Arr;
 }
 
-void ArrayX :: Accept()   //getter
+void ArrayX :: Accept()   
 {
     int i = 0;
     cout<<"Enter the elements : "<<"\n";
@@ -36,7 +36,7 @@ void ArrayX :: Accept()   //getter
     }
 }
 
-void ArrayX :: Display()  //setter
+void ArrayX :: Display()  
 {
     int i = 0;
     cout<<"Elemets of the array are : "<<"\n";
@@ -47,7 +47,7 @@ void ArrayX :: Display()  //setter
     }
 }
 
-int ArrayX :: Summation()  //setter
+int ArrayX :: Summation()  
 {
     int i = 0;
     int Sum = 0;
@@ -71,19 +71,3 @@ int main()
 
     return 0;
 }
-
-/*
-Enter the elements :
-10
-20
-30
-40
-50
-Elemets of the array are :
-10
-20
-30
-40
-50
-Summation is : 150
-*/
