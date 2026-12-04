@@ -1,5 +1,5 @@
-//accept the number from user and print number is prime or not
-//final
+// Accept the number from user and print number is prime or not
+
 import java.util.Scanner;
 
 class NumberX
@@ -7,7 +7,7 @@ class NumberX
    public boolean CheckPrime(int iNo)
    {
         int iCnt = 0;
-        boolean bFlag = true;               //Flag used only in boolean
+        boolean bFlag = true;               
 
         for(iCnt = 2 ; iCnt <= (iNo / 2) ; iCnt++)
         {
