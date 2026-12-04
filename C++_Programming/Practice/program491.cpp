@@ -29,7 +29,7 @@ ArrayX<T> :: ~ArrayX()
 }
 
 template <class T>
-void ArrayX<T> :: Accept()   //getter
+void ArrayX<T> :: Accept()
 {
     int i = 0;
     cout<<"Enter the elements : "<<"\n";
@@ -41,7 +41,7 @@ void ArrayX<T> :: Accept()   //getter
 }
 
 template <class T>
-void ArrayX<T> :: Display()  //setter
+void ArrayX<T> :: Display()  
 {
     int i = 0;
     cout<<"Elemets of the array are : "<<"\n";
@@ -53,7 +53,7 @@ void ArrayX<T> :: Display()  //setter
 }
 
 template <class T>
-T ArrayX<T> :: Summation()  //setter
+T ArrayX<T> :: Summation()  
 {
     int i = 0;
     T Sum = 0;
@@ -77,19 +77,3 @@ int main()
 
     return 0;
 }
-
-/*
-Enter the elements :
-10
-20
-30
-40
-50
-Elemets of the array are :
-10
-20
-30
-40
-50
-Summation is : 150
-*/
