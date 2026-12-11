@@ -8,7 +8,7 @@ int main()
 {
     int iValue = 11;
 
-    CallByValue(iValue);        // internally -> CallByValue(11)
+    CallByValue(iValue);        
 
     printf("Value after function call : %d\n",iValue);
 
