@@ -1,6 +1,6 @@
 #include<stdio.h>
 
-void Display(int Arr[])            // [] -> Subscript Operator
+void Display(int Arr[])            
 {
     int iCnt = 0;
 
