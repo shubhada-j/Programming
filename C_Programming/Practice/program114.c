@@ -14,7 +14,7 @@ int main()
 {
     int Brr[4] = {10,20,30,40};
 
-    Display(Brr,4);     //callbyaddress(1st parameter),callbyvalue(2nd parameter)
+    Display(Brr,4);     
     
     return 0;
 }
