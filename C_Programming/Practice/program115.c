@@ -14,9 +14,9 @@ int main()
 {
     int iLength = 4 ;
 
-    int Brr[iLength] = {10,20,30,40};       //error
+    int Brr[iLength] = {10,20,30,40};       
 
-    Display(Brr,iLength);     //callbyaddress(1st parameter),callbyvalue(2nd parameter)
+    Display(Brr,iLength);     
     
     return 0;
 }
