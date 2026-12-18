@@ -25,7 +25,7 @@ int main()
         scanf("%d",&Brr[iCnt]);
     }
 
-    iRet = Summation(Brr,iLength);     //callbyaddress(1st parameter),callbyvalue(2nd parameter)
+    iRet = Summation(Brr,iLength);     
     
     printf("Summation is: %d",iRet);
 
