@@ -23,7 +23,7 @@ int main()
     Brr[2] = 30;
     Brr[3] = 40;
 
-    Display(Brr,iLength);     //callbyaddress(1st parameter),callbyvalue(2nd parameter)
+    Display(Brr,iLength);     
     
     return 0;
 }
