@@ -2,7 +2,6 @@
 #include<stdlib.h>
 #include<stdbool.h>
  
-
 bool LinearSearch(int Arr[],int iSize,int iNo)
 {
     int iCnt = 0;
@@ -57,5 +56,4 @@ int main()
     free(Brr);
 
     return 0;
-
 }
