@@ -1,7 +1,6 @@
 #include<stdio.h>
 #include<stdlib.h>
 #include<stdbool.h>
- 
 
 bool LinearSearch(int Arr[],int iSize)
 {
@@ -11,7 +10,7 @@ bool LinearSearch(int Arr[],int iSize)
     {
         if (Arr[iCnt] == 11) 
         {
-            return true;            //bad programming 
+            return true;            
         }    
     }
 
