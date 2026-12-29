@@ -8,7 +8,7 @@ class program137
 
         int Arr[] = {10,20,30,40,50};
 
-        System.out.println(Arr.length);     //length -> Property (it gives the length of array)
+        System.out.println(Arr.length);
 
         System.out.println(Arr[0]);
         System.out.println(Arr[1]);
