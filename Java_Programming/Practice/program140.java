@@ -8,12 +8,11 @@ class program140
 
         int Arr[] = {10,20,30,40,50};
 
-        //bad programming practice(int iCnt)
         for(int iCnt = 0; iCnt < Arr.length; iCnt++)
         {
             System.out.println(Arr[iCnt]);
         }
 
-        System.out.println(iCnt);       //error -> iCnt initilize inside the for loop so its life end after ending the loop 
+        System.out.println(iCnt); 
     }
 }
