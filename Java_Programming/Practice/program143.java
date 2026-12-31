@@ -55,5 +55,3 @@ class program143
         System.gc();
     }
 }
-
-//when we call the summation function ih the main function we have to declare the summation function as static otherwie it cannot call
